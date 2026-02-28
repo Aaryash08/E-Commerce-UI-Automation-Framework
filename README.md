@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Application - End-to-End UI Automation Capstone Project
 
 ## Overview
@@ -141,3 +142,6 @@ GitHub Actions workflow is available at:
 - `.github/workflows/robot-framework.yml`
 
 It runs tests on both Chrome and Firefox and uploads reports as artifacts.
+=======
+# E-Commerce-UI-Automation-Framework
+>>>>>>> a6139cda70bc5f577c31fb1b493f2d020d0ae3ea
